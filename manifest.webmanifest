@@ -1,0 +1,13 @@
+{
+  "name": "Silli — Night Helper",
+  "short_name": "Silli Night",
+  "start_url": "/night/",
+  "scope": "/night/",
+  "display": "standalone",
+  "background_color": "#0b1014",
+  "theme_color": "#0b1014",
+  "icons": [
+    { "src": "/night/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/night/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
